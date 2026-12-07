@@ -90,19 +90,22 @@ jobs:
         run: |
           $ErrorActionPreference = "Stop"
           choco upgrade innosetup --yes --no-progress
-          $ISCC = if (Get-Command "ISCC.exe" -ErrorAction SilentlyContinue) {
-            (Get-Command "ISCC.exe").Source
-          } elseif (Test-Path -LiteralPath "C:\Program Files (x86)\Inno Setup 6\ISCC.exe") {
-            "C:\Program Files (x86)\Inno Setup 6\ISCC.exe"
-          } else {
-            throw "[ERROR] ISCC.exe not found after choco upgrade innosetup!"
+          # choco 的 Get-Command 可能返回 C:\ProgramData\Chocolatey\bin 下的 shim（该目录没有 Languages\ 子目录），
+          # 故优先在"真实安装目录"里查找同时含 ISCC.exe 与 Languages\Arabic.isl 的那一个。
+          $candidateDirs = @("C:\Program Files (x86)\Inno Setup 6", "C:\Program Files\Inno Setup 6")
+          $cmdISCC = Get-Command "ISCC.exe" -ErrorAction SilentlyContinue
+          if ($cmdISCC) { $candidateDirs += (Split-Path -Parent $cmdISCC.Source) }
+          $InnoDir = $null
+          foreach ($d in $candidateDirs) {
+            $hasIsrc = Test-Path -LiteralPath (Join-Path $d "ISCC.exe")
+            $hasArabic = Test-Path -LiteralPath (Join-Path $d "Languages\Arabic.isl") -PathType Leaf
+            if ($hasIsrc -and $hasArabic) { $InnoDir = $d; break }
           }
-          $InnoDir = Split-Path -Parent $ISCC
-          $ArabicIsl = Join-Path $InnoDir "Languages\Arabic.isl"
-          if (-not (Test-Path -LiteralPath $ArabicIsl -PathType Leaf)) {
-            throw "[ERROR] Inno Setup at $InnoDir is missing Languages\Arabic.isl (requires Inno Setup 6.4.1+)."
+          if (-not $InnoDir) {
+            throw "[ERROR] No Inno Setup 6.4.1+ with Languages\Arabic.isl found. Checked: $($candidateDirs -join '; ')."
           }
-          Write-Host "[OK] Inno Setup ready ($ISCC) with Arabic.isl verified."
+          $ISCC = Join-Path $InnoDir "ISCC.exe"
+          Write-Host "[OK] Inno Setup ready ($ISCC) with Arabic.isl verified at $InnoDir."
 
       - name: Setup MSVC & CMake Developer Command Prompt
         uses: ilammy/msvc-dev-cmd@v1
