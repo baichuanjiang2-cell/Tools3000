@@ -6274,7 +6274,11 @@ TEST(UiI18nTest, StrictLazySingleCatalogLoadingFallbackMigrationAndLoggerBilingu
 TEST(UiI18nTest, CustomLanguagePackValidationOverrideExtensionAndHotReload) {
     using namespace tools3000::core;
 
-    const auto tempRoot = std::filesystem::temp_directory_path() /
+    // TEMP 环境变量可能为 8.3 短名形式（如 C:\Users\RUNNER~1\...），而 ConfigManager::initialize
+    // 经 WinUtils::resolveTrustedDirectoryPath 规范化为长名（runneradmin）；此处对临时基准目录做同一
+    // 规范化，确保下方路径断言两侧同为规范长名形式，避免 lexically_normal 不展开短名导致误报失败。
+    const auto tempBase = WinUtils::resolveTrustedDirectoryPath(std::filesystem::temp_directory_path());
+    const auto tempRoot = tempBase /
         (L"Tools3000_UiI18nCustomPackTest_" + std::to_wstring(GetCurrentProcessId()) + L"_" +
          std::to_wstring(GetTickCount64()));
     const auto tempCfgDir = tempRoot / L"config";
