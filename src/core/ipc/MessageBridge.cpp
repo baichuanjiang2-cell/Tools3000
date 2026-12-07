@@ -3564,6 +3564,7 @@ void MessageBridge::registerBuiltinHandlers() {
             {"trayIconTheme", config.get<std::string>("/general/trayIconTheme", "system")},
             {"trayLeftClickAction", normalizeTrayLeftClickAction(config.get<std::string>("/general/trayLeftClickAction", std::string(kDefaultTrayLeftClickAction)))},
             {"trayLeftClickFeature", normalizeTrayLeftClickFeature(config.get<std::string>("/general/trayLeftClickFeature", std::string(kDefaultTrayLeftClickFeature)))},
+            {"showMainWindowOnAutoStart", config.get<bool>("/general/showMainWindowOnAutoStart", true)},
         };
     });
     registerHandler("general.getFileManagerConfig", [](const json& params) -> json {
@@ -3622,7 +3623,7 @@ void MessageBridge::registerBuiltinHandlers() {
     });
     registerHandler("general.updateSettings", [](const json& params) -> json {
         static const std::unordered_set<std::string> boolKeys = {
-            "autoStart", "runAsAdmin", "minimizeToTray", "checkUpdates", "autoDownloadUpdates", "anonymousUpdatePing", "showChangelogOnUpdate", "autoReleaseSettingsMemory", "keycastEnabled", "showOnboarding"
+            "autoStart", "runAsAdmin", "minimizeToTray", "checkUpdates", "autoDownloadUpdates", "anonymousUpdatePing", "showChangelogOnUpdate", "autoReleaseSettingsMemory", "keycastEnabled", "showOnboarding", "showMainWindowOnAutoStart"
         };
         static const std::unordered_set<std::string> themes = {"system", "light", "dark"};
         static const std::unordered_set<std::string> trayIconThemes = {"system", "auto", "light", "dark", "color"};

@@ -59,7 +59,8 @@
     "performance": "Memory Policy",
     "window_manager": "Window Manager",
     "keyboard_remapper": "Keyboard Remapper",
-    "hotkeys": "Shortcuts"
+    "hotkeys": "Shortcuts",
+    "translate": "Translate"
   },
   "navSubtitle": {
     "stats": "Keystrokes and mouse usage activity",
@@ -87,7 +88,8 @@
     "performance": "Hardware-adaptive memory governance, budget caps, and automatic reclamation expectations",
     "window_manager": "SnapZones visual tiling, desktop workspaces, quick window switcher & lightweight window utilities",
     "keyboard_remapper": "Remap keys & shortcuts, silently launch programs/CLI tools, and use CapsLock as a navigation layer",
-    "hotkeys": "Review, customize shortcuts, check conflicts, and exclude specific apps in one place"
+    "hotkeys": "Review, customize shortcuts, check conflicts, and exclude specific apps in one place",
+    "translate": "Type text and translate it into your target language"
   },
   "extension": {
     "statusRunning": "Running",
@@ -448,7 +450,11 @@
     "trayFeatureClipboard": "Clipboard History",
     "trayFeatureSearch": "Quick Search",
     "trayFeatureTranslate": "Quick Translate",
-    "trayFeaturePauseGesture": "Pause / Resume Gestures"
+    "trayFeaturePauseGesture": "Pause / Resume Gestures",
+    "showMainWindowOnAutoStart": "Show main window on auto-start",
+    "showMainWindowOnAutoStartDesc": "Show the settings window when the app starts automatically at login, instead of staying silently in the tray",
+    "quickAccess": "Quick Access",
+    "clipboardQuickDesc": "Open the clipboard history panel in one click."
   },
   "plugins": {
     "capabilities": "Module capabilities",
@@ -2014,7 +2020,8 @@
     "kw_performance": "memory policy ram working set reclaim trim suspend unload destroy idle schedule adaptive tier hdd ssd gpu igpu webview2 shared env zero preload performance",
     "kw_window_manager": "window manager snapzones fancyzones powertoys tiling grid canvas workspace quick switch always on top pin opacity alt drag focus border monitor tray rescue",
     "kw_keyboard_remapper": "keyboard remapper remap key shortcut combo program cli nircmd capslock ijkl vim hjkl esdf arrow app profile",
-    "kw_hotkeys": "shortcut hotkey keybind conflict rebind yield exclude bypass ssms emacs"
+    "kw_hotkeys": "shortcut hotkey keybind conflict rebind yield exclude bypass ssms emacs",
+    "kw_translate": "translate translation language text convert bilingual"
   },
   "onboarding": {
     "welcomeTitle": "Welcome to Tools3000",
@@ -4862,5 +4869,15 @@
     "searchPlaceholder": "Search commands (e.g. tray, screenshot, top)...",
     "categoryAll": "All",
     "empty": "No matching built-in commands"
+  },
+  "translatePage": {
+    "placeholder": "Type or paste the text you want to translate...",
+    "targetLang": "Target Language",
+    "langAuto": "Auto (Smart Detect)",
+    "translateBtn": "Translate",
+    "translateFailed": "Translation failed",
+    "detected": "Detected: {{lang}}",
+    "copied": "Copied",
+    "resultHint": "Translation will appear here"
   }
 }

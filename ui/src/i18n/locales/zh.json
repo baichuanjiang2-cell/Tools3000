@@ -59,7 +59,8 @@
     "performance": "内存策略",
     "window_manager": "窗口管理",
     "keyboard_remapper": "键盘映射",
-    "hotkeys": "快捷键一览"
+    "hotkeys": "快捷键一览",
+    "translate": "翻译"
   },
   "navSubtitle": {
     "stats": "按键和鼠标活动使用统计",
@@ -87,7 +88,8 @@
     "performance": "跨硬件自适应内存治理策略、容量封顶与自动回收预期总览",
     "window_manager": "磁吸分屏、工作区快照、窗口速切与 5 项轻量窗口工具",
     "keyboard_remapper": "单键与快捷键自由改键、静默带参启动外部程序，并内置 CapsLock 引导导航层",
-    "hotkeys": "统一查看、自定义快捷键、检测冲突与设置排除应用"
+    "hotkeys": "统一查看、自定义快捷键、检测冲突与设置排除应用",
+    "translate": "输入文字，翻译成你想要的目标语言"
   },
   "extension": {
     "statusRunning": "运行中",
@@ -448,7 +450,11 @@
     "trayFeatureClipboard": "剪贴板历史",
     "trayFeatureSearch": "全局秒搜",
     "trayFeatureTranslate": "划词与剪贴板翻译",
-    "trayFeaturePauseGesture": "暂停 / 恢复鼠标手势"
+    "trayFeaturePauseGesture": "暂停 / 恢复鼠标手势",
+    "showMainWindowOnAutoStart": "开机自启时显示主窗口",
+    "showMainWindowOnAutoStartDesc": "登录自启动时显示设置窗口，而不是静默驻留托盘",
+    "quickAccess": "快速访问",
+    "clipboardQuickDesc": "一键打开剪贴板历史面板。"
   },
   "plugins": {
     "capabilities": "模块能力",
@@ -2014,7 +2020,8 @@
     "kw_performance": "内存 策略 回收 休眠 挂起 卸载 释放 工作集 性能 自适应 分级 机械盘 固态 核显 共享环境 归零 neicun celue huishou zishiying",
     "kw_window_manager": "窗口管理 分屏 磁吸 布局 工作区 快速切换 置顶 透明度 拖拽 焦点边框 多屏 托盘 营救 snapzones fancyzones powertoys",
     "kw_keyboard_remapper": "键盘映射 改键 单键 快捷键 组合键 启动程序 命令行 静默运行 nircmd capslock 引导层 方向键 分应用 jianpan yingshe gaijian",
-    "kw_hotkeys": "快捷键 热键 冲突 绑定 重绑 避让 让位 免打扰 shortcut hotkey keybind conflict"
+    "kw_hotkeys": "快捷键 热键 冲突 绑定 重绑 避让 让位 免打扰 shortcut hotkey keybind conflict",
+    "kw_translate": "翻译 文字 语言 转换 互译"
   },
   "onboarding": {
     "welcomeTitle": "欢迎使用 Tools3000",
@@ -4862,5 +4869,15 @@
     "searchPlaceholder": "搜索命令（如 托盘、截图、顶部、tray）...",
     "categoryAll": "全部",
     "empty": "未找到匹配的内置命令"
+  },
+  "translatePage": {
+    "placeholder": "输入或粘贴要翻译的文字……",
+    "targetLang": "目标语言",
+    "langAuto": "自动（智能识别）",
+    "translateBtn": "翻译",
+    "translateFailed": "翻译失败",
+    "detected": "检测到：{{lang}}",
+    "copied": "已复制",
+    "resultHint": "翻译结果将显示在这里"
   }
 }

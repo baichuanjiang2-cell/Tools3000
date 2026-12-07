@@ -65,6 +65,7 @@
 #include "core/hotkey/KeyboardHook.h"
 #include "core/hotkey/MouseHook.h"
 #include "core/ipc/MessageBridge.h"
+#include "core/translate/TranslationService.h"
 #include "core/stats/StatsManager.h"
 #include "core/crash/CrashHandler.h"
 #include "core/audio/AppVolumeController.h"
@@ -971,6 +972,10 @@ int WINAPI wWinMain(HINSTANCE hInstance, HINSTANCE /*hPrevInstance*/,
         tools3000::core::EventBus::instance().publish(
             tools3000::core::ShowToastEvent{
                 tools3000::core::trWCstr(L"Tools3000 已启动", L"Tools3000 started")});
+    } else if ((hasCommandLineFlag(L"--silent") || hasCommandLineFlag(L"--autostart")) &&
+               tools3000::core::ConfigManager::instance().get<bool>("/general/showMainWindowOnAutoStart", true)) {
+        // 登录自启动（非工作区启动）且用户选择显示主窗口：呈现设置窗口，但保持安静（不弹 toast）。
+        showSettingsWindow();
     }
 
     LOG_INFO("程序启动完成，进入消息循环");
@@ -3543,6 +3548,42 @@ void initializeSubsystems(HWND hwnd, bool preloadSettings) {
                 tools3000::ui::activeClipboardPopupHost().show(GetModuleHandleW(nullptr));
             });
             return {{"success", true}};
+        });
+
+        // ── 翻译页宿主级处理器（独立于 capture 插件生命周期，禁用截图插件后仍可用）──
+        mb.registerHostHandler("translate.pageGetSettings", [](const nlohmann::json&) -> nlohmann::json {
+            const auto s = tools3000::core::translate::TranslationService::instance().loadSettings();
+            return {
+                {"targetLang", s.targetLang},
+                {"secondaryTargetLang", s.secondaryTargetLang},
+            };
+        });
+
+        mb.registerAsyncHostHandler("translate.pageTranslate", [](const nlohmann::json& params) -> nlohmann::json {
+            using namespace tools3000::core::translate;
+            const std::string text = params.is_object() ? params.value("text", "") : std::string();
+            if (text.empty()) {
+                return {{"success", false}, {"errorCode", "empty_input"}, {"errorMessage", "No text to translate"}};
+            }
+            TranslationBatchRequest req;
+            req.texts = {text};
+            req.uiLanguageCode = tools3000::core::UiI18n::getEffectiveLanguageTag();
+            const std::string targetLang = params.is_object() ? params.value("targetLang", "") : std::string();
+            if (!targetLang.empty() && targetLang != TranslationConstants::kTargetLangAuto) {
+                req.targetLangOverride = TranslationService::canonicalizeLanguageCode(targetLang);
+                req.lockTargetLanguage = true;
+            }
+            const auto res = TranslationService::instance().translateBatch(req);
+            return {
+                {"success", res.success},
+                {"translation", res.translations.empty() ? std::string() : res.translations[0]},
+                {"detectedSourceLang", res.detectedSourceLang},
+                {"resolvedTargetLang", res.effectiveTargetLang},
+                {"providerUsed", res.providerUsed},
+                {"elapsedMs", res.elapsedMs},
+                {"errorCode", res.errorCode},
+                {"errorMessage", res.errorDetail},
+            };
         });
 
         mb.registerHostHandler("clipboard.hideWindow", [](const nlohmann::json&) -> nlohmann::json {

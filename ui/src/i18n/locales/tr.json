@@ -59,7 +59,8 @@
     "performance": "Bellek İlkesi",
     "window_manager": "Pencere Yöneticisi",
     "keyboard_remapper": "Klavye Yeniden Eşleyici",
-    "hotkeys": "Kısayollar"
+    "hotkeys": "Kısayollar",
+    "translate": "Çeviri"
   },
   "navSubtitle": {
     "stats": "Tuş vuruşları ve fare kullanım etkinliği",
@@ -87,7 +88,8 @@
     "performance": "Donanıma uyarlanan bellek yönetimi, bütçe sınırları ve otomatik geri kazanım beklentileri",
     "window_manager": "SnapZones görsel döşeme, masaüstü çalışma alanları, hızlı pencere değiştirici ve hafif pencere araçları",
     "keyboard_remapper": "Tuşları ve kısayolları yeniden eşleyin, programları/CLI araçlarını sessizce başlatın ve CapsLock'u gezinme katmanı olarak kullanın",
-    "hotkeys": "Kısayolları tek yerden inceleyin, özelleştirin, çakışmaları denetleyin ve belirli uygulamaları hariç tutun"
+    "hotkeys": "Kısayolları tek yerden inceleyin, özelleştirin, çakışmaları denetleyin ve belirli uygulamaları hariç tutun",
+    "translate": "Metin yazın ve hedef dilinize çevirin"
   },
   "extension": {
     "statusRunning": "Çalışıyor",
@@ -448,7 +450,11 @@
     "trayFeatureClipboard": "Pano Geçmişi",
     "trayFeatureSearch": "Hızlı Arama",
     "trayFeatureTranslate": "Hızlı Çeviri",
-    "trayFeaturePauseGesture": "Hareketleri Duraklat / Devam Ettir"
+    "trayFeaturePauseGesture": "Hareketleri Duraklat / Devam Ettir",
+    "showMainWindowOnAutoStart": "Otomatik başlangıçta ana pencereyi göster",
+    "showMainWindowOnAutoStartDesc": "Oturum açıldığında uygulama otomatik başlarken sessizce tepside beklemek yerine ayarlar penceresini göster",
+    "quickAccess": "Hızlı erişim",
+    "clipboardQuickDesc": "Panoya geçmişi panelini tek tıkla açın."
   },
   "plugins": {
     "capabilities": "Modül yetenekleri",
@@ -2014,7 +2020,8 @@
     "kw_performance": "bellek ilkesi ram çalışma kümesi geri kazan kırp askıya al kaldır yok et boşta zamanlama uyarlamalı katman hdd ssd gpu igpu webview2 paylaşılan ortam sıfır ön yükleme performans",
     "kw_window_manager": "pencere yöneticisi snapzones fancyzones powertoys döşeme ızgara tuval çalışma alanları hızlı geçiş her zaman üstte sabitle opaklık alt sürükleme odak kenarlık monitör tepsi kurtarma",
     "kw_keyboard_remapper": "klavye yeniden eşleyici yeniden eşle tuş kısayol kombinasyon program cli nircmd capslock ijkl vim hjkl esdf ok uygulama profili",
-    "kw_hotkeys": "kısayol tuş ataması çakışma yeniden ata devret hariç tut atla ssms emacs"
+    "kw_hotkeys": "kısayol tuş ataması çakışma yeniden ata devret hariç tut atla ssms emacs",
+    "kw_translate": "çeviri metin dil dönüştür çok dilli"
   },
   "onboarding": {
     "welcomeTitle": "Tools3000'e Hoş Geldiniz",
@@ -4862,5 +4869,15 @@
     "searchPlaceholder": "Komut ara (örn. tepsi, ekran görüntüsü)...",
     "categoryAll": "Tümü",
     "empty": "Eşleşen yerleşik komut yok"
+  },
+  "translatePage": {
+    "placeholder": "Çevirmek istediğiniz metni yazın veya yapıştırın...",
+    "targetLang": "Hedef dil",
+    "langAuto": "Otomatik (akıllı algılama)",
+    "translateBtn": "Çevir",
+    "translateFailed": "Çeviri başarısız oldu",
+    "detected": "Algılandı: {{lang}}",
+    "copied": "Kopyalandı",
+    "resultHint": "Çeviri burada görünecek"
   }
 }

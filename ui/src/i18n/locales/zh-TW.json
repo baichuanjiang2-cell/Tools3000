@@ -59,7 +59,8 @@
     "performance": "記憶體策略",
     "window_manager": "視窗管理",
     "keyboard_remapper": "鍵盤映射",
-    "hotkeys": "快速鍵一覽"
+    "hotkeys": "快速鍵一覽",
+    "translate": "翻譯"
   },
   "navSubtitle": {
     "stats": "按鍵與滑鼠活動使用統計",
@@ -87,7 +88,8 @@
     "performance": "跨硬體自適應記憶體治理策略、容量封頂與自動回收預期總覽",
     "window_manager": "磁吸分屏、工作區快照、視窗速切與 5 項輕量視窗工具",
     "keyboard_remapper": "單鍵與快捷鍵自由改鍵、靜默帶參啟動外部程式，並內建 CapsLock 引導導覽層",
-    "hotkeys": "統一檢視、自訂快速鍵、偵測衝突與設定排除應用"
+    "hotkeys": "統一檢視、自訂快速鍵、偵測衝突與設定排除應用",
+    "translate": "輸入文字，翻譯成你想要的目標語言"
   },
   "extension": {
     "statusRunning": "執行中",
@@ -448,7 +450,11 @@
     "trayFeatureClipboard": "剪貼簿歷史",
     "trayFeatureSearch": "全域秒搜",
     "trayFeatureTranslate": "劃詞與剪貼簿翻譯",
-    "trayFeaturePauseGesture": "暫停 / 恢復滑鼠手勢"
+    "trayFeaturePauseGesture": "暫停 / 恢復滑鼠手勢",
+    "showMainWindowOnAutoStart": "开机自启时显示主窗口",
+    "showMainWindowOnAutoStartDesc": "登入自啟動時顯示設定視窗，而不是靜默常駐系統匣",
+    "quickAccess": "快速存取",
+    "clipboardQuickDesc": "一鍵開啟剪貼簿歷史面板。"
   },
   "plugins": {
     "capabilities": "模組能力",
@@ -2014,7 +2020,8 @@
     "kw_performance": "記憶體 策略 回收 休眠 暫停 卸載 釋放 工作集 效能 自適應 分級 機械硬碟 固態 內顯 共享環境 歸零 neicun celue huishou",
     "kw_window_manager": "視窗管理 分屏 磁吸 版面 工作區 快速切換 置頂 透明度 拖曳 焦點邊框 多螢幕 系統列 救援 snapzones fancyzones powertoys",
     "kw_keyboard_remapper": "鍵盤映射 改鍵 單鍵 快捷鍵 組合鍵 啟動程式 命令列 靜默執行 nircmd capslock 引導層 方向鍵 分應用",
-    "kw_hotkeys": "快速鍵 熱鍵 衝突 綁定 重綁 避讓 讓位 免打擾 shortcut hotkey keybind conflict"
+    "kw_hotkeys": "快速鍵 熱鍵 衝突 綁定 重綁 避讓 讓位 免打擾 shortcut hotkey keybind conflict",
+    "kw_translate": "翻譯 文字 語言 轉換 互譯"
   },
   "onboarding": {
     "welcomeTitle": "歡迎使用 Tools3000",
@@ -4862,5 +4869,15 @@
     "searchPlaceholder": "搜尋命令（如 系統列、截圖、頂部、tray）...",
     "categoryAll": "全部",
     "empty": "找不到符合的內建命令"
+  },
+  "translatePage": {
+    "placeholder": "輸入或貼上要翻譯的文字……",
+    "targetLang": "目標語言",
+    "langAuto": "自動（智慧辨識）",
+    "translateBtn": "翻譯",
+    "translateFailed": "翻譯失敗",
+    "detected": "偵測到：{{lang}}",
+    "copied": "已複製",
+    "resultHint": "翻譯結果將顯示在这里"
   }
 }

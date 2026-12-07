@@ -59,7 +59,8 @@
     "performance": "Speicherrichtlinie",
     "window_manager": "Fensterverwaltung",
     "keyboard_remapper": "Tastaturbelegung",
-    "hotkeys": "Tastenkürzel"
+    "hotkeys": "Tastenkürzel",
+    "translate": "Übersetzen"
   },
   "navSubtitle": {
     "stats": "Tastatur- und Mausaktivitätsstatistiken",
@@ -87,7 +88,8 @@
     "performance": "Hardwareadaptive Speicherverwaltung, Budget-Obergrenzen und automatische Rückgewinnung",
     "window_manager": "Visuelles SnapZones-Tiling, Arbeitsbereiche, Fenster-Schnellwechsel & schlanke Fensterwerkzeuge",
     "keyboard_remapper": "Tasten & Tastenkürzel neu belegen, Programme/CLI-Tools lautlos starten und CapsLock als Navigationsebene nutzen",
-    "hotkeys": "Tastenkürzel einsehen, anpassen, Konflikte prüfen und bestimmte Apps zentral ausschließen"
+    "hotkeys": "Tastenkürzel einsehen, anpassen, Konflikte prüfen und bestimmte Apps zentral ausschließen",
+    "translate": "Text eingeben und in die Zielsprache übersetzen"
   },
   "extension": {
     "statusRunning": "Wird ausgeführt",
@@ -448,7 +450,11 @@
     "trayFeatureClipboard": "Zwischenablageverlauf",
     "trayFeatureSearch": "Schnellsuche",
     "trayFeatureTranslate": "Schnellübersetzung",
-    "trayFeaturePauseGesture": "Gesten pausieren / fortsetzen"
+    "trayFeaturePauseGesture": "Gesten pausieren / fortsetzen",
+    "showMainWindowOnAutoStart": "Hauptfenster bei Autostart anzeigen",
+    "showMainWindowOnAutoStartDesc": "Das Einstellungsfenster anzeigen, wenn die App bei der Anmeldung automatisch startet, statt still im Tray zu verweilen",
+    "quickAccess": "Schnellzugriff",
+    "clipboardQuickDesc": "Das Verlaufsfeld der Zwischenablage mit einem Klick öffnen."
   },
   "plugins": {
     "capabilities": "Modulfunktionen",
@@ -2014,7 +2020,8 @@
     "kw_performance": "speicherrichtlinie ram arbeitssatz rückgewinnung kürzen ruhezustand entladen leerlauf zeitplan adaptiv hdd ssd gpu igpu webview2 umgebung leistung",
     "kw_window_manager": "fensterverwaltung snapzones fancyzones powertoys kacheln raster arbeitsbereiche schnellwechsel immer im vordergrund anheften deckkraft alt ziehen fokusrahmen monitor infobereich",
     "kw_keyboard_remapper": "tastaturbelegung neubelegung taste tastenkürzel kombination programm cli nircmd capslock ijkl vim hjkl esdf pfeil app profil",
-    "kw_hotkeys": "tastenkürzel hotkey tastenkombi konflikt neubelegung weichen ausschließen umgehen ssms emacs"
+    "kw_hotkeys": "tastenkürzel hotkey tastenkombi konflikt neubelegung weichen ausschließen umgehen ssms emacs",
+    "kw_translate": "übersetzen Übersetzung Text Sprache konvertieren mehrsprachig"
   },
   "onboarding": {
     "welcomeTitle": "Willkommen bei Tools3000",
@@ -4862,5 +4869,15 @@
     "searchPlaceholder": "Befehle suchen (z. B. Infobereich, Screenshot)...",
     "categoryAll": "Alle",
     "empty": "Keine passenden integrierten Befehle"
+  },
+  "translatePage": {
+    "placeholder": "Gib den Text ein, den du übersetzen möchtest...",
+    "targetLang": "Zielsprache",
+    "langAuto": "Auto (Intelligente Erkennung)",
+    "translateBtn": "Übersetzen",
+    "translateFailed": "Übersetzung fehlgeschlagen",
+    "detected": "Erkannt: {{lang}}",
+    "copied": "Kopiert",
+    "resultHint": "Die Übersetzung erscheint hier"
   }
 }

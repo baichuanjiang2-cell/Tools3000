@@ -59,7 +59,8 @@
     "performance": "Política de Memoria",
     "window_manager": "Gestor de ventanas",
     "keyboard_remapper": "Remapeador de Teclas",
-    "hotkeys": "Atajos"
+    "hotkeys": "Atajos",
+    "translate": "Traducir"
   },
   "navSubtitle": {
     "stats": "Actividad y estadísticas de teclado y ratón",
@@ -87,7 +88,8 @@
     "performance": "Política de memoria adaptable al hardware, topes y expectativas de liberación",
     "window_manager": "Mosaico visual SnapZones, espacios de trabajo, cambio rápido y utilidades ligeras de ventana",
     "keyboard_remapper": "Remapea teclas y atajos, ejecuta programas/CLI en silencio con argumentos y usa la capa CapsLock",
-    "hotkeys": "Revisa, personaliza atajos, detecta conflictos y excluye aplicaciones específicas"
+    "hotkeys": "Revisa, personaliza atajos, detecta conflictos y excluye aplicaciones específicas",
+    "translate": "Escribe un texto y tradúcelo a tu idioma de destino"
   },
   "extension": {
     "statusRunning": "En ejecución",
@@ -448,7 +450,11 @@
     "trayFeatureClipboard": "Historial del portapapeles",
     "trayFeatureSearch": "Búsqueda rápida",
     "trayFeatureTranslate": "Traducción rápida",
-    "trayFeaturePauseGesture": "Pausar / Reanudar gestos"
+    "trayFeaturePauseGesture": "Pausar / Reanudar gestos",
+    "showMainWindowOnAutoStart": "Mostrar ventana principal al iniciar automáticamente",
+    "showMainWindowOnAutoStartDesc": "Mostrar la ventana de configuración cuando la app se inicie automáticamente al iniciar sesión, en lugar de permanecer en silencio en la bandeja",
+    "quickAccess": "Acceso rápido",
+    "clipboardQuickDesc": "Abre el panel del historial del portapapeles con un clic."
   },
   "plugins": {
     "capabilities": "Capacidades del módulo",
@@ -2014,7 +2020,8 @@
     "kw_performance": "memoria política ram limpieza suspensión descarga conjunto trabajo rendimiento adaptable nivel HDD SSD GPU WebView2",
     "kw_window_manager": "gestor ventanas snapzones fancyzones powertoys mosaico cuadricula lienzo espacio trabajo cambio rapido siempre visible opacidad arrastrar alt borde foco monitor bandeja",
     "kw_keyboard_remapper": "keyboard remapper remapeador teclas atajos ejecutar programa cli capslock ijkl vim hjkl esdf",
-    "kw_hotkeys": "atajo tecla conflicto reasignar ceder excepcion shortcut hotkey keybind"
+    "kw_hotkeys": "atajo tecla conflicto reasignar ceder excepcion shortcut hotkey keybind",
+    "kw_translate": "traducir traducción texto idioma convertir bilingüe"
   },
   "onboarding": {
     "welcomeTitle": "Te damos la bienvenida a Tools3000",
@@ -4862,5 +4869,15 @@
     "searchPlaceholder": "Buscar comandos (ej.: bandeja, captura)...",
     "categoryAll": "Todos",
     "empty": "No hay comandos integrados coincidentes"
+  },
+  "translatePage": {
+    "placeholder": "Escribe o pega el texto que quieres traducir...",
+    "targetLang": "Idioma de destino",
+    "langAuto": "Automático (detección inteligente)",
+    "translateBtn": "Traducir",
+    "translateFailed": "Error de traducción",
+    "detected": "Detectado: {{lang}}",
+    "copied": "Copiado",
+    "resultHint": "La traducción aparecerá aquí"
   }
 }

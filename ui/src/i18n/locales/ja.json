@@ -59,7 +59,8 @@
     "performance": "メモリポリシー",
     "window_manager": "ウィンドウ管理",
     "keyboard_remapper": "キーボードリマップ",
-    "hotkeys": "ショートカット一覧"
+    "hotkeys": "ショートカット一覧",
+    "translate": "翻訳"
   },
   "navSubtitle": {
     "stats": "キーボード入力とマウス操作の利用アクティビティ",
@@ -87,7 +88,8 @@
     "performance": "ハードウェア適応型のメモリ制御、上限設計、自動回収ポリシー一覧",
     "window_manager": "SnapZones 分割レイアウト、ワークスペース、高速切替、軽量ウィンドウツール",
     "keyboard_remapper": "単キー・ショートカット変更、引数付きサイレント起動、CapsLock ナビゲーション層を一元管理",
-    "hotkeys": "ショートカットの確認・変更、競合チェック、除外アプリの設定を一括管理"
+    "hotkeys": "ショートカットの確認・変更、競合チェック、除外アプリの設定を一括管理",
+    "translate": "テキストを入力して、目的の言語に翻訳"
   },
   "extension": {
     "statusRunning": "稼働中",
@@ -448,7 +450,11 @@
     "trayFeatureClipboard": "クリップボード履歴",
     "trayFeatureSearch": "クイック検索",
     "trayFeatureTranslate": "クイック翻訳",
-    "trayFeaturePauseGesture": "マウスジェスチャーの一時停止 / 再開"
+    "trayFeaturePauseGesture": "マウスジェスチャーの一時停止 / 再開",
+    "showMainWindowOnAutoStart": "自動起動時にメインウィンドウを表示",
+    "showMainWindowOnAutoStartDesc": "ログイン時の自動起動で、トレイで静かに待機する代わりに設定ウィンドウを表示",
+    "quickAccess": "クイックアクセス",
+    "clipboardQuickDesc": "クリップボード履歴パネルをワンクリックで開く。"
   },
   "plugins": {
     "capabilities": "モジュール機能",
@@ -2014,7 +2020,8 @@
     "kw_performance": "メモリ ポリシー 回収 休止 一時停止 解放 ワーキングセット パフォーマンス 自動調整 HDD SSD GPU WebView2",
     "kw_window_manager": "ウィンドウ管理 分割 タイリング レイアウト ワークスペース 高速切替 最前面 透過 ドラッグ フォーカス枠 マルチモニター トレイ snapzones fancyzones powertoys",
     "kw_keyboard_remapper": "keyboard remapper キーボード リマップ キー変更 ショートカット 起動 capslock ijkl vim hjkl esdf",
-    "kw_hotkeys": "ショートカット ホットキー キー割り当て 競合 除外 shortcut hotkey keybind conflict"
+    "kw_hotkeys": "ショートカット ホットキー キー割り当て 競合 除外 shortcut hotkey keybind conflict",
+    "kw_translate": "翻訳 文字 言語 変換 多言語"
   },
   "onboarding": {
     "welcomeTitle": "Tools3000 へようこそ",
@@ -4862,5 +4869,15 @@
     "searchPlaceholder": "コマンドを検索（例: トレイ、スクリーンショット）...",
     "categoryAll": "すべて",
     "empty": "一致する組み込みコマンドがありません"
+  },
+  "translatePage": {
+    "placeholder": "翻訳したいテキストを入力または貼り付け...",
+    "targetLang": "翻訳先言語",
+    "langAuto": "自動（スマート検出）",
+    "translateBtn": "翻訳",
+    "translateFailed": "翻訳に失敗しました",
+    "detected": "検出：{{lang}}",
+    "copied": "コピーしました",
+    "resultHint": "翻訳結果がここに表示されます"
   }
 }

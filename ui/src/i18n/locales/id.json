@@ -59,7 +59,8 @@
     "performance": "Kebijakan Memori",
     "window_manager": "Pengelola Jendela",
     "keyboard_remapper": "Pemetaan Papan Ketik",
-    "hotkeys": "Pintasan"
+    "hotkeys": "Pintasan",
+    "translate": "Terjemahan"
   },
   "navSubtitle": {
     "stats": "Statistik penggunaan tombol dan aktivitas tetikus",
@@ -87,7 +88,8 @@
     "performance": "Tata kelola memori adaptif perangkat keras, batas kapasitas, dan ekspektasi reklamasi otomatis",
     "window_manager": "Penataan visual SnapZones, Ruang Kerja desktop, Alih Cepat jendela & utilitas jendela ringan",
     "keyboard_remapper": "Petakan ulang tombol & pintasan, jalankan program/alat CLI secara senyap, dan gunakan CapsLock sebagai lapisan navigasi",
-    "hotkeys": "Tinjau, sesuaikan pintasan, periksa konflik, dan kecualikan aplikasi tertentu di satu tempat"
+    "hotkeys": "Tinjau, sesuaikan pintasan, periksa konflik, dan kecualikan aplikasi tertentu di satu tempat",
+    "translate": "Ketik teks dan terjemahkan ke bahasa yang Anda pilih"
   },
   "extension": {
     "statusRunning": "Berjalan",
@@ -448,7 +450,11 @@
     "trayFeatureClipboard": "Riwayat Papan Klip",
     "trayFeatureSearch": "Pencarian Cepat",
     "trayFeatureTranslate": "Terjemahan Cepat",
-    "trayFeaturePauseGesture": "Jeda / Lanjutkan Gestur"
+    "trayFeaturePauseGesture": "Jeda / Lanjutkan Gestur",
+    "showMainWindowOnAutoStart": "Tampilkan jendela utama saat mulai otomatis",
+    "showMainWindowOnAutoStartDesc": "Tampilkan jendela pengaturan saat aplikasi mulai otomatis saat login, alih-alih diam-diam di baki sistem",
+    "quickAccess": "Akses cepat",
+    "clipboardQuickDesc": "Buka panel riwayat papan klip dengan satu klik."
   },
   "plugins": {
     "capabilities": "Kemampuan modul",
@@ -2014,7 +2020,8 @@
     "kw_performance": "kebijakan memori ram working set reklamasi pangkas tangguhkan bongkar hancurkan diam jadwal adaptif tingkat hdd ssd gpu igpu webview2 lingkungan bersama nol pramuat performa",
     "kw_window_manager": "pengelola jendela snapzones fancyzones powertoys ubin kisi kanvas ruang kerja alih cepat selalu di atas sematkan opasitas seret alt batas fokus monitor baki penyelamatan",
     "kw_keyboard_remapper": "pemetaan papan ketik petakan ulang tombol pintasan kombinasi program cli nircmd capslock ijkl vim hjkl esdf panah profil aplikasi",
-    "kw_hotkeys": "pintasan tombol pintas konflik ikat ulang mengalah kecualikan lewati ssms emacs"
+    "kw_hotkeys": "pintasan tombol pintas konflik ikat ulang mengalah kecualikan lewati ssms emacs",
+    "kw_translate": "terjemah teks bahasa konversi dwibahasa"
   },
   "onboarding": {
     "welcomeTitle": "Selamat Datang di Tools3000",
@@ -4862,5 +4869,15 @@
     "searchPlaceholder": "Cari perintah (mis. baki, tangkapan)...",
     "categoryAll": "Semua",
     "empty": "Tidak ada perintah bawaan yang cocok"
+  },
+  "translatePage": {
+    "placeholder": "Ketik atau tempel teks yang ingin kamu terjemahkan...",
+    "targetLang": "Bahasa target",
+    "langAuto": "Otomatis (deteksi pintar)",
+    "translateBtn": "Terjemahkan",
+    "translateFailed": "Terjemahan gagal",
+    "detected": "Terdeteksi: {{lang}}",
+    "copied": "Disalin",
+    "resultHint": "Terjemahan akan muncul di sini"
   }
 }

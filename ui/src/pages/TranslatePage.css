@@ -1,0 +1,117 @@
+/* ── TranslatePage — 翻译页样式 ──────────────────────────────────────────── */
+
+.translate-page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 4px 0 24px;
+}
+
+.translate-page__textarea {
+  width: 100%;
+  min-height: 150px;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm, 8px);
+  border: 1px solid var(--input-border, var(--well-border));
+  background: var(--input-bg, var(--well-bg));
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 500;
+  line-height: 1.6;
+  resize: vertical;
+  box-sizing: border-box;
+  transition: border-color 140ms ease;
+}
+
+.translate-page__textarea:focus {
+  border-color: var(--primary);
+  outline: none;
+}
+
+.translate-page__textarea:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.translate-page__controls {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 14px;
+  flex-wrap: wrap;
+}
+
+.translate-page__lang {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+  min-width: 220px;
+  max-width: 360px;
+}
+
+.translate-page__lang-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.translate-page__status,
+.translate-page__error,
+.translate-page__hint {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 4px;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.translate-page__error {
+  color: var(--danger);
+}
+
+.translate-page__result {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.translate-page__result-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.translate-page__detected {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.translate-page__result-text {
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.7;
+  color: var(--text-primary);
+  white-space: pre-wrap;
+  word-break: break-word;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm, 8px);
+  background: var(--well-bg);
+  border: 1px solid var(--well-border);
+}
+
+@media (max-width: 720px) {
+  .translate-page__controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .translate-page__lang {
+    max-width: none;
+  }
+}

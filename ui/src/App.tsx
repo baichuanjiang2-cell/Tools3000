@@ -51,6 +51,7 @@ import './App.css';
 const GesturePage = lazy(() => import('./pages/GesturePage').then((module) => ({ default: module.GesturePage })));
 const CapturePage = lazy(() => import('./pages/CapturePage').then((module) => ({ default: module.CapturePage })));
 const OcrPage = lazy(() => import('./pages/OcrPage').then((module) => ({ default: module.OcrPage })));
+const TranslatePage = lazy(() => import('./pages/TranslatePage').then((module) => ({ default: module.TranslatePage })));
 const GeneralPage = lazy(() => import('./pages/GeneralPage').then((module) => ({ default: module.GeneralPage })));
 const HotkeysPage = lazy(() => import('./pages/HotkeysPage').then((module) => ({ default: module.HotkeysPage })));
 const AboutPage = lazy(() => import('./pages/AboutPage').then((module) => ({ default: module.AboutPage })));
@@ -718,6 +719,7 @@ function App() {
       case 'hotcorner':       return <HotCornerPage />;
       case 'capture':         return <CapturePage />;
       case 'ocr':             return <OcrPage />;
+      case 'translate':       return <TranslatePage />;
       case 'history':         return <HistoryPage />;
       case 'search':          return <SearchPage />;
       case 'clipboard':       return <ClipboardPage />;

@@ -59,7 +59,8 @@
     "performance": "메모리 정책",
     "window_manager": "창 관리",
     "keyboard_remapper": "키보드 리매퍼",
-    "hotkeys": "단축키 목록"
+    "hotkeys": "단축키 목록",
+    "translate": "번역"
   },
   "navSubtitle": {
     "stats": "키보드 및 마우스 사용 활동 통계",
@@ -87,7 +88,8 @@
     "performance": "하드웨어 적응형 메모리 거버넌스, 상한 정책 및 자동 회수 기준 요약",
     "window_manager": "SnapZones 화면 분할, 작업 공간, 빠른 창 전환 및 5가지 경량 창 유틸리티",
     "keyboard_remapper": "단일 키·단축키 변경, 인자 포함 무음 프로그램 실행 및 CapsLock 탐색 레이어 통합 관리",
-    "hotkeys": "단축키 확인, 사용자 지정, 충돌 검사 및 제외 앱을 한곳에서 관리합니다"
+    "hotkeys": "단축키 확인, 사용자 지정, 충돌 검사 및 제외 앱을 한곳에서 관리합니다",
+    "translate": "텍스트를 입력하여 원하는 언어로 번역"
   },
   "extension": {
     "statusRunning": "실행 중",
@@ -448,7 +450,11 @@
     "trayFeatureClipboard": "클립보드 기록",
     "trayFeatureSearch": "빠른 검색",
     "trayFeatureTranslate": "빠른 번역",
-    "trayFeaturePauseGesture": "마우스 제스처 일시중지 / 재개"
+    "trayFeaturePauseGesture": "마우스 제스처 일시중지 / 재개",
+    "showMainWindowOnAutoStart": "자동 시작 시 메인 창 표시",
+    "showMainWindowOnAutoStartDesc": "로그인 시 자동 시작할 때 트레이에서 조용히 대기하는 대신 설정 창을 표시",
+    "quickAccess": "빠른 접근",
+    "clipboardQuickDesc": "클립보드 기록 패널을 한 번의 클릭으로 엽니다."
   },
   "plugins": {
     "capabilities": "모듈 기능",
@@ -2014,7 +2020,8 @@
     "kw_performance": "메모리 정책 회수 절전 일시중지 해제 작업집합 성능 자동적응 등급 HDD SSD GPU WebView2 공유환경",
     "kw_window_manager": "창 관리 분할 타일링 레이아웃 작업 공간 빠른 전환 항상 위 투명도 드래그 포커스 테두리 멀티 모니터 트레이 snapzones fancyzones powertoys",
     "kw_keyboard_remapper": "keyboard remapper 키보드 리매퍼 키 변경 단축키 실행 capslock ijkl vim hjkl esdf",
-    "kw_hotkeys": "단축키 핫키 키바인딩 충돌 제외 자동양보 shortcut hotkey keybind conflict"
+    "kw_hotkeys": "단축키 핫키 키바인딩 충돌 제외 자동양보 shortcut hotkey keybind conflict",
+    "kw_translate": "번역 텍스트 언어 변환 다국어"
   },
   "onboarding": {
     "welcomeTitle": "Tools3000에 오신 것을 환영합니다",
@@ -4862,5 +4869,15 @@
     "searchPlaceholder": "명령 검색 (예: 트레이, 스크린샷)...",
     "categoryAll": "전체",
     "empty": "일치하는 내장 명령이 없습니다"
+  },
+  "translatePage": {
+    "placeholder": "번역할 텍스트를 입력하거나 붙여넣으세요...",
+    "targetLang": "대상 언어",
+    "langAuto": "자동 (스마트 감지)",
+    "translateBtn": "번역",
+    "translateFailed": "번역 실패",
+    "detected": "감지됨: {{lang}}",
+    "copied": "복사됨",
+    "resultHint": "번역 결과가 여기에 표시됩니다"
   }
 }

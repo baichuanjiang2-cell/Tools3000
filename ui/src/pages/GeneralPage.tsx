@@ -67,6 +67,7 @@ import {
   ShieldCheck,
   MemoryStick,
   ArrowUpRight,
+  ClipboardList,
 } from 'lucide-react';
 import './GeneralPage.css';
 
@@ -122,6 +123,7 @@ interface GeneralSettings {
   trayIconTheme?: string;
   trayLeftClickAction?: TrayLeftClickAction;
   trayLeftClickFeature?: TrayLeftClickFeature;
+  showMainWindowOnAutoStart?: boolean;
 }
 
 interface OperationResult {
@@ -540,6 +542,20 @@ export const GeneralPage: FC<GeneralPageProps> = ({ onNavigate, onOpenOnboarding
 
   return (
     <div className="general-page" style={{ animation: 'fadeIn 0.3s ease' }}>
+      {/* ── 0. 快速访问 ─────────────────────────────────────────────── */}
+      <SettingGroup title={t('general.quickAccess', 'Quick Access')} icon={<ArrowUpRight size={20} strokeWidth={2.5} />}>
+        <Card>
+          <SettingRow
+            label={t('nav.clipboard', 'Clipboard History')}
+            description={t('general.clipboardQuickDesc', 'Open the clipboard history panel in one click.')}
+          >
+            <Button variant="primary" onClick={() => void bridgeRequest('clipboard.showWindow')}>
+              <ClipboardList size={14} aria-hidden="true" />
+              <span>{t('clipboardPage.openNowBtn', 'Open History Panel')}</span>
+            </Button>
+          </SettingRow>
+        </Card>
+      </SettingGroup>
       {/* ── 1. 启动与运行权限 ───────────────────────────────────────── */}
       <SettingGroup title={t('general.startupAndPrivilege')} icon={<Zap size={20} strokeWidth={2.5} />}>
         <Card>
@@ -550,6 +566,16 @@ export const GeneralPage: FC<GeneralPageProps> = ({ onNavigate, onOpenOnboarding
             checked={settings.autoStart}
             onChange={(v) => updateSetting('autoStart', v)}
           />
+          <SubSettingGroup disabled={!settings.autoStart}>
+            <Toggle
+              id="showMainWindowOnAutoStart"
+              label={t('general.showMainWindowOnAutoStart')}
+              description={t('general.showMainWindowOnAutoStartDesc')}
+              checked={settings.showMainWindowOnAutoStart ?? true}
+              onChange={(v) => updateSetting('showMainWindowOnAutoStart', v)}
+              disabled={!settings.autoStart}
+            />
+          </SubSettingGroup>
           <Toggle
             id="runAsAdmin"
             label={t('general.runAsAdmin')}

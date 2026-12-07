@@ -45,6 +45,7 @@ const LONG_RUNNING_METHODS = new Set([
   'feedback.submit',
   'system.pickForegroundWindow',
   'search.warmup',
+  'translate.pageTranslate',
 ]);
 
 const HEAVY_SEARCH_METHODS = new Set([

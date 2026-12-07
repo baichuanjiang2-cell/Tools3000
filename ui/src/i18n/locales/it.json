@@ -59,7 +59,8 @@
     "performance": "Gestione memoria",
     "window_manager": "Gestore finestre",
     "keyboard_remapper": "Rimappatura tastiera",
-    "hotkeys": "Scorciatoie"
+    "hotkeys": "Scorciatoie",
+    "translate": "Traduci"
   },
   "navSubtitle": {
     "stats": "Statistiche di utilizzo di tastiera e mouse",
@@ -87,7 +88,8 @@
     "performance": "Gestione adattiva della memoria in base all'hardware, limiti di utilizzo e recupero automatico",
     "window_manager": "Affiancamento visivo SnapZones, aree di lavoro desktop, cambio rapido finestre e utilità leggere",
     "keyboard_remapper": "Rimappa tasti e scorciatoie, avvia programmi o strumenti CLI in silenzio e usa CapsLock come livello di navigazione",
-    "hotkeys": "Esamina, personalizza le scorciatoie, verifica i conflitti ed escludi app specifiche in un unico posto"
+    "hotkeys": "Esamina, personalizza le scorciatoie, verifica i conflitti ed escludi app specifiche in un unico posto",
+    "translate": "Digita un testo e tradurlo nella lingua di destinazione"
   },
   "extension": {
     "statusRunning": "In esecuzione",
@@ -448,7 +450,11 @@
     "trayFeatureClipboard": "Cronologia appunti",
     "trayFeatureSearch": "Ricerca rapida",
     "trayFeatureTranslate": "Traduzione rapida",
-    "trayFeaturePauseGesture": "Metti in pausa / Riprendi gesti"
+    "trayFeaturePauseGesture": "Metti in pausa / Riprendi gesti",
+    "showMainWindowOnAutoStart": "Mostra finestra principale all'avvio automatico",
+    "showMainWindowOnAutoStartDesc": "Mostra la finestra delle impostazioni quando l'app si avvia automaticamente all'accesso, invece di rimanere silenziosamente nell'area di notifica",
+    "quickAccess": "Accesso rapido",
+    "clipboardQuickDesc": "Apri il pannello della cronologia degli appunti con un clic."
   },
   "plugins": {
     "capabilities": "Funzionalità del modulo",
@@ -2014,7 +2020,8 @@
     "kw_performance": "criteri memoria ram working set recupero trim sospendi scarica distruggi inattivo pianifica adattivo livello hdd ssd gpu igpu webview2 ambiente condiviso zero precaricamento prestazioni",
     "kw_window_manager": "gestore finestre snapzones fancyzones powertoys affiancamento griglia tela aree di lavoro cambio rapido sempre in primo piano fissa opacità alt trascina bordo fuoco monitor tray recupero",
     "kw_keyboard_remapper": "rimappatura tastiera rimappa tasto scorciatoia combinazione programma cli nircmd capslock ijkl vim hjkl esdf frecce profilo app",
-    "kw_hotkeys": "scorciatoia tasto rapido conflitto riassegna cedi escludi bypassa ssms emacs"
+    "kw_hotkeys": "scorciatoia tasto rapido conflitto riassegna cedi escludi bypassa ssms emacs",
+    "kw_translate": "tradurre traduzione testo lingua convertire bilingue"
   },
   "onboarding": {
     "welcomeTitle": "Benvenuto in Tools3000",
@@ -4862,5 +4869,15 @@
     "searchPlaceholder": "Cerca comandi (es. barra, schermata)...",
     "categoryAll": "Tutti",
     "empty": "Nessun comando integrato corrispondente"
+  },
+  "translatePage": {
+    "placeholder": "Digita o incolla il testo da tradurre...",
+    "targetLang": "Lingua di destinazione",
+    "langAuto": "Auto (rilevamento intelligente)",
+    "translateBtn": "Traduci",
+    "translateFailed": "Traduzione fallita",
+    "detected": "Rilevato: {{lang}}",
+    "copied": "Copiato",
+    "resultHint": "La traduzione apparirà qui"
   }
 }

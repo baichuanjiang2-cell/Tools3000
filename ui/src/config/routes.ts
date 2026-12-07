@@ -15,6 +15,7 @@ import {
   Camera,
   History,
   FileText,
+  Languages,
   BarChart3,
   MemoryStick,
   Info,
@@ -87,6 +88,7 @@ export const APP_ROUTES: readonly RouteItemConfig[] = [
   { id: 'capture', labelKey: 'nav.capture', subtitleKey: 'navSubtitle.capture', category: 'core_tools', icon: Camera, toneStart: '#f43f5e', toneEnd: '#e11d48', canvasWidth: 'workspace', requiresPlugin: 'capture' },
   { id: 'history', labelKey: 'nav.history', subtitleKey: 'navSubtitle.history', category: 'core_tools', icon: History, toneStart: '#06b6d4', toneEnd: '#0891b2', canvasWidth: 'workspace', requiresPlugin: 'capture' },
   { id: 'ocr', labelKey: 'nav.ocr', subtitleKey: 'navSubtitle.ocr', category: 'core_tools', icon: FileText, toneStart: '#10b981', toneEnd: '#059669', canvasWidth: 'reading', requiresPlugin: 'capture' },
+  { id: 'translate', labelKey: 'nav.translate', subtitleKey: 'navSubtitle.translate', category: 'core_tools', icon: Languages, toneStart: '#a855f7', toneEnd: '#9333ea', canvasWidth: 'reading' },
   { id: 'clipboard', labelKey: 'nav.clipboard', subtitleKey: 'navSubtitle.clipboard', category: 'core_tools', icon: ClipboardList, toneStart: '#0ea5e9', toneEnd: '#6366f1', canvasWidth: 'reading', requiresPlugin: 'clipboard' },
   // 2. 键鼠操控与输入提效
   { id: 'gesture', labelKey: 'nav.gesture', subtitleKey: 'navSubtitle.gesture', category: 'core_tools', icon: Mouse, toneStart: '#8b5cf6', toneEnd: '#7c3aed', canvasWidth: 'workspace', requiresPlugin: 'gesture' },
